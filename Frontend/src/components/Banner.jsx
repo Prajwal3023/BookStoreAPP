@@ -28,7 +28,7 @@ function Banner() {
               <input type="email" placeholder="mail@site.com" required />
             </label>
           </div>
-            <button className="btn bg-pink-500 text-white hover:bg-pink-600 mt-6 btn-secondary px-2 ">Secondary</button>
+            <button className="btn bg-pink-500 text-white hover:bg-pink-600 mt-6 btn-secondary px-2 ">Get Started</button>
           <div className="validator-hint hidden">Enter valid email address</div>
         </div>
         <div className=' order-1 w-full md:w-1/2 dark:bg-slate-900 dark:text-white'>
